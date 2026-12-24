@@ -1,0 +1,5 @@
+priority,incidents,median_hours,sla_met
+1 - Critical,248,80.2,0.0202
+2 - High,394,40.8,0.0051
+3 - Moderate,22584,22.0,0.6401
+4 - Low,746,6.0,0.8365

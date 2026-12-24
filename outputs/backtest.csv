@@ -1,0 +1,22 @@
+week,model,actual,forecast,wape_daily,wape_hourly
+7,same as last week,1995.0,2008,0.086,0.312
+7,mean of all weeks,1995.0,1962,0.104,0.25
+7,shape x median of last 4 weeks,1995.0,1992,0.103,0.251
+8,same as last week,1401.0,1995,0.577,0.808
+8,mean of all weeks,1401.0,1967,0.487,0.704
+8,shape x median of last 4 weeks,1401.0,2002,0.501,0.718
+9,same as last week,2046.0,1401,0.387,0.564
+9,mean of all weeks,2046.0,1896,0.135,0.267
+9,shape x median of last 4 weeks,2046.0,2002,0.138,0.268
+10,same as last week,2064.0,2046,0.058,0.358
+10,mean of all weeks,2064.0,1913,0.105,0.279
+10,shape x median of last 4 weeks,2064.0,2002,0.097,0.285
+11,same as last week,1736.0,2064,0.189,0.449
+11,mean of all weeks,1736.0,1928,0.111,0.378
+11,shape x median of last 4 weeks,1736.0,2020,0.164,0.4
+12,same as last week,1779.0,1736,0.11,0.397
+12,mean of all weeks,1779.0,1911,0.081,0.279
+12,shape x median of last 4 weeks,1779.0,1891,0.078,0.275
+13,same as last week,1177.0,1779,0.53,0.722
+13,mean of all weeks,1177.0,1900,0.614,0.735
+13,shape x median of last 4 weeks,1177.0,1912,0.625,0.744

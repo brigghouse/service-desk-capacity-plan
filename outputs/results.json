@@ -1,0 +1,53 @@
+{
+  "weeks": 13,
+  "incidents": 23972,
+  "forecast_error": {
+    "mean of all weeks": {
+      "wape_daily": 0.234,
+      "wape_hourly": 0.413
+    },
+    "shape x median of last 4 weeks": {
+      "wape_daily": 0.244,
+      "wape_hourly": 0.42
+    },
+    "same as last week": {
+      "wape_daily": 0.277,
+      "wape_hourly": 0.516
+    }
+  },
+  "forecast_week_total": 1844,
+  "share_of_demand_in_staffed_hours": 0.864,
+  "monday_9am": {
+    "incidents_per_hour": 58.7,
+    "agents": 16,
+    "service_level_by_agents": {
+      "16": 0.876,
+      "15": 0.786,
+      "14": 0.644
+    }
+  },
+  "agent_hours_per_week": 498,
+  "fte": 19.0,
+  "annual_cost": 615000.0,
+  "flat_roster": {
+    "agents": 16,
+    "fte": 36.6,
+    "annual_cost": 1185000.0
+  },
+  "handling_time_sensitivity": {
+    "8 min": {
+      "fte": 13.8,
+      "cost": 445577.1
+    },
+    "12 min": {
+      "fte": 19.0,
+      "cost": 614674.3
+    },
+    "16 min": {
+      "fte": 23.6,
+      "cost": 764022.9
+    }
+  },
+  "sla_today": 0.629,
+  "sla_if_half_of_2plus_became_1": 0.656
+}
